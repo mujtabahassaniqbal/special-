@@ -49,7 +49,7 @@ function LetterText({ onAgain }) {
         <Reveal as="p" className="type-script text-[clamp(2.4rem,10vw,3.5rem)]">
           {lastLetter.closing}
         </Reveal>
-        <Signature name={lastLetter.signature} className="mt-4 text-[clamp(2.6rem,12.6vw,7.5rem)] text-gold" />
+        <Signature name={lastLetter.signature} className="mt-4 text-[clamp(2.3rem,11.6vw,7.5rem)] text-gold" />
       </div>
       <Reveal className="mt-20 flex justify-center">
         <button onClick={onAgain} className="min-h-14 rounded-full border border-cream/40 px-8 type-action transition-colors duration-500 hover:bg-cream hover:text-burgundy">

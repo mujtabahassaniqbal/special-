@@ -21,7 +21,7 @@ export default function Signature({ name, className = '' }) {
       >
         {name}
       </motion.span>
-      <svg viewBox="0 0 300 34" className="-mt-[0.16em] block w-full overflow-visible" fill="none" aria-hidden="true">
+      <svg viewBox="0 0 300 34" className="-mt-[0.16em] block w-0 min-w-full overflow-visible" fill="none" aria-hidden="true">
         <motion.path
           d="M8 20C70 6 170 4 268 10c18 1 14 9 0 10-46 3-108 3-146 10"
           stroke="currentColor"
@@ -32,7 +32,7 @@ export default function Signature({ name, className = '' }) {
         />
       </svg>
       <motion.span
-        className="absolute top-[0.42em] -right-[0.5em] text-dusty"
+        className="absolute top-[0.42em] -right-[0.4em] text-dusty"
         variants={{ hidden: { scale: 0, rotate: -30 }, show: { scale: 1, rotate: 12 } }}
         transition={{ type: 'spring', stiffness: 200, damping: 10, delay: writing + 1.1 }}
       >

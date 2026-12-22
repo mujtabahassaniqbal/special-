@@ -14,7 +14,7 @@
   --font-display: 'Playfair Display Variable', 'Playfair Display', Georgia, 'Times New Roman', serif;
   --font-text: 'Lora Variable', 'Lora', Georgia, 'Times New Roman', serif;
   --font-sans: 'DM Sans Variable', 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
-  --font-script: 'Allura', 'Segoe Script', 'Snell Roundhand', cursive;
+  --font-script: 'Great Vibes', 'Segoe Script', 'Snell Roundhand', cursive;
 
   --ease-silk: cubic-bezier(0.22, 1, 0.36, 1);
 }
@@ -54,7 +54,7 @@
    Playfair Display: hero > title > lead / statement > heading > subhead
    Lora:             letter (long-form), body (short paragraphs)
    DM Sans:          label, action
-   Allura:           script (names, greetings, signatures, "I promise") */
+   Great Vibes:      script (names, greetings, signatures, "I promise") */
 @utility type-hero {
   font-family: var(--font-display);
   font-weight: 600;

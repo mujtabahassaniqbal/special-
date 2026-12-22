@@ -75,12 +75,12 @@ export default function Invitation() {
           <motion.span className="type-lead block" {...rise(2)}>
             {invitation.greeting}
           </motion.span>{' '}
-          <motion.span className="type-script block text-[clamp(4.4rem,23.5vw,12rem)] leading-[0.95]" {...rise(2.2)}>
+          <motion.span className="type-script block text-[clamp(4.8rem,25.5vw,10rem)] leading-[1.05]" {...rise(2.2)}>
             {invitation.name}
           </motion.span>
         </h1>
 
-        <motion.div ref={envelope} className="relative mt-[clamp(2.5rem,8svh,5rem)] w-[min(54vw,21rem,36svh)]" {...rise(1.8)}>
+        <motion.div ref={envelope} className="relative mt-[clamp(3rem,10.5svh,6.5rem)] w-[min(54vw,21rem,36svh)]" {...rise(1.8)}>
           <Bouquet />
           <div className="anim-float relative drop-shadow-[0_24px_34px_rgb(96_56_73/0.28)]">
             <Envelope tone="cream" open={open}>
@@ -89,7 +89,7 @@ export default function Invitation() {
           </div>
         </motion.div>
 
-        <motion.p className="type-letter mt-[clamp(2.5rem,7svh,4.5rem)] max-w-[27ch] leading-[1.6] text-balance sm:max-w-[38ch]" {...rise(2.6)}>
+        <motion.p className="type-letter mt-[clamp(2.5rem,6svh,4rem)] max-w-[27ch] leading-[1.6] text-balance sm:max-w-[38ch]" {...rise(2.6)}>
           {invitation.subtitle}
         </motion.p>
         <motion.div className="mt-6" {...rise(2.9)}>
