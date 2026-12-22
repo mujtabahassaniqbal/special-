@@ -114,6 +114,14 @@ export const universe = {
   ],
 }
 
+// Names are drawn from the letters in src/lib/constellation.js.
+export const stars = {
+  heading: ['Our Names', 'in the Stars'],
+  intro: 'Look up for a moment. The sky has been trying to tell you something.',
+  names: ['Mujtaba', 'Zahra'],
+  again: 'Watch it again',
+}
+
 export const here = {
   heading: ['If You Were Here', 'Right Now...'],
   text: [
@@ -219,6 +227,13 @@ export const openWhen = {
       message: "No occasion. No reason. I wanted you to have one envelope that says it plainly: you're my favourite girl, my favourite notification and my favourite part of any day. Always, Buggu.",
     },
   ],
+}
+
+export const garden = {
+  heading: ['A Garden', 'That Blooms for You'],
+  intro: 'Touch the grass and a flower will grow. Plant ten, and the garden will tell you a secret.',
+  hint: 'Tap anywhere in the garden',
+  message: 'Every flower is beautiful, but none is as special as you.',
 }
 
 export const forever = {

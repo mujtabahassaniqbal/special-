@@ -179,6 +179,10 @@
 @keyframes bar {
   50% { transform: scaleY(0.35); }
 }
+@keyframes flap {
+  50% { transform: scaleX(0.35); }
+}
+.anim-flap { animation: flap 0.55s ease-in-out infinite; transform-origin: 0 0; }
 .anim-float { animation: float 6s ease-in-out infinite; }
 .anim-heartbeat { animation: heartbeat 2.8s ease-in-out infinite; transform-origin: center; }
 .anim-sway { animation: sway 5s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: 50% 100%; }
@@ -187,7 +191,7 @@
 .anim-bar { animation: bar 0.9s ease-in-out infinite; transform-origin: bottom; }
 
 @media (prefers-reduced-motion: reduce) {
-  .anim-float, .anim-heartbeat, .anim-sway, .anim-turn, .anim-twinkle, .anim-bar { animation: none; }
+  .anim-flap, .anim-float, .anim-heartbeat, .anim-sway, .anim-turn, .anim-twinkle, .anim-bar { animation: none; }
 }
 
 /* ---------- Dialog reset ---------- */

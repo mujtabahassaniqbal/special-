@@ -31,7 +31,7 @@ function Rail() {
               onClick={() => goTo(i)}
               aria-current={i === active ? 'step' : undefined}
               aria-label={`Chapter ${i + 1}: ${c.title}`}
-              className="group relative flex h-[min(2rem,6svh)] w-[18px] items-center lg:size-8 justify-center rounded-full"
+              className="group relative flex h-[min(2rem,5svh)] w-[18px] items-center lg:size-8 justify-center rounded-full"
             >
               {i === active ? (
                 <motion.span layoutId="rail-heart" className="block w-3 text-burgundy lg:w-4">
